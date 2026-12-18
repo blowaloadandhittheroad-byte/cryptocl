@@ -12,8 +12,8 @@ jobs:
           distribution: temurin
           java-version: 17
       - uses: gradle/actions/setup-gradle@v4
-      - run: chmod +x gradlew && ./gradlew assembleDebug
-      - run: mv app/build/outputs/apk/debug/app-debug.apk CryptoPulse.apk
+      - run: chmod +x gradlew && ./gradlew assembleRelease
+      - run: mv app/build/outputs/apk/release/app-release.apk CryptoPulse.apk
       - uses: actions/upload-artifact@v4
         with:
           name: CryptoPulse-apk
